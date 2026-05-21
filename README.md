@@ -22,7 +22,7 @@ Dans le code, modifie ces lignes :
 
 const char* ssid = "REDMI 15C";
 const char* pass = "bentanick2986";
-
+(Vous pourrez chnager)
 ⚠️ Important : évite de laisser tes identifiants WiFi en clair dans un projet public.
 
 🧠 Fonctionnement
